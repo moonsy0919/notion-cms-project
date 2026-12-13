@@ -205,7 +205,7 @@
     - 버그 수정: 프로필 저장 후 타이틀 즉시 반영 — `ProfileForm` handleSubmit에서 `router.refresh()` 추가
     - OG 이미지 기본값 설정 — `app/opengraph-image.tsx` 신규(CDN 캐시), `app/setup/layout.tsx` 신규, `metadataBase` 설정, PUBLIC_PATHS 등록
   - ✅ Lighthouse 목표: Performance 96 / Accessibility 100 / Best Practices 100 / SEO 100 달성
-  - ✅ Vercel 배포 완료 — `https://notion-cms-project-delta-azure.vercel.app` (환경변수 등록 없이 배포)
+  - ✅ Vercel 배포 완료 — `https://notion-autofolio.vercel.app` (환경변수 등록 없이 배포, 초기 도메인 `notion-cms-project-delta-azure`에서 변경)
   - ✅ Playwright MCP 프로덕션 E2E 검증:
     - `/` → `/setup` 리다이렉트, `/projects`·`/about` 직접 접근도 동일 리다이렉트 확인
     - `/opengraph-image` 다크 코드 에디터 테마 이미지 정상 렌더링 확인

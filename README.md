@@ -4,6 +4,8 @@ Notion을 CMS로 활용하여 프로젝트 경험과 기술 역량을 보여주�
 Notion DB에 GitHub URL만 추가하면 Claude AI가 저장소를 분석해 프로젝트 속성과 본문을 자동으로 채워줍니다.
 API 키는 브라우저 UI에서 직접 입력하며(BYO Key), 서버 환경변수나 별도 인프라 없이 Vercel Hobby 플랜에 바로 배포할 수 있습니다.
 
+🔗 **배포 사이트**: [https://notion-autofolio.vercel.app](https://notion-autofolio.vercel.app)
+
 ![Lighthouse Performance](https://img.shields.io/badge/Performance-96-brightgreen) ![Lighthouse Accessibility](https://img.shields.io/badge/Accessibility-100-brightgreen) ![Lighthouse Best Practices](https://img.shields.io/badge/Best%20Practices-100-brightgreen) ![Lighthouse SEO](https://img.shields.io/badge/SEO-100-brightgreen)
 
 ## 기술 스택
@@ -199,6 +201,8 @@ public/                           # robots.txt, 아바타 폴백, 가이드 스�
 ```
 
 ## Vercel 배포
+
+현재 배포 주소: [https://notion-autofolio.vercel.app](https://notion-autofolio.vercel.app)
 
 환경변수 설정 없이 바로 배포할 수 있습니다. API 키는 배포 후 온보딩에서 입력합니다.
 
